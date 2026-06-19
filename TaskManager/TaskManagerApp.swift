@@ -6,12 +6,13 @@
 //
 
 import SwiftUI
-
+import SwiftData
 @main
 struct TaskManagerApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            TaskViewContainer()
         }
+        .modelContainer(for:TaskModel.self)
     }
 }
